@@ -76,6 +76,24 @@ In the **Display** section:
 
 Changes apply at once, to open pages too.
 
+### Deleting your account
+
+In the **Delete my account** section, click **Delete my account…**. Trameo first shows what will happen:
+
+- your personal workspace is deleted with its pages. An administrator can still restore it for 30 days, then it is erased for good;
+- you leave the shared workspaces you are a member of.
+
+To keep a copy of your pages, click **Export my personal workspace** before going further (see [Exporting a whole workspace](EN-Exporting#exporting-a-whole-workspace)).
+
+Type your **Password**, then click **Delete my account**. You are signed out on all your devices, and the copies kept on this device are erased.
+
+![Deleting your own account](https://raw.githubusercontent.com/wiki/amigne/trameo/en/images/delete-account.png)
+
+Your account cannot be deleted while:
+
+- you are the only owner of a shared workspace: make another member its owner (see [Members and roles](EN-Workspaces-and-sharing#members-and-roles)) or delete it (see [Deleting a shared workspace](EN-Workspaces-and-sharing#deleting-a-shared-workspace)) first;
+- you are the only administrator of the server: make another account an administrator first (see [Accounts](EN-Administration#accounts)).
+
 ## Signing out
 
 Click your name at the bottom of the sidebar, then **Sign out**.
