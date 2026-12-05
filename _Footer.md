@@ -1,0 +1,1 @@
+This wiki is generated from [docs/users](https://github.com/amigne/trameo/tree/dev/docs/users) in the repository: change the guide there. · Ce wiki est généré depuis [docs/users](https://github.com/amigne/trameo/tree/dev/docs/users) dans le dépôt : modifiez le guide là-bas.

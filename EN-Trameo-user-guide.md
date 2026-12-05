@@ -1,0 +1,32 @@
+_[Français](FR-Guide-d'utilisation-de-Trameo)_
+
+# Trameo user guide
+
+Trameo is a notes and knowledge application. Your pages are kept on your device and synchronized with your Trameo server: you can keep writing without a network, and your changes are sent when it comes back.
+
+This guide explains how to use every feature of Trameo. If you are new to it, the tutorial takes you through the main ones step by step.
+
+## Display language
+
+The interface and this guide exist in English and in French. To change the language of the interface, click your name at the bottom of the sidebar, then **My account**, and choose in **Language and region** (section **Display**). The region also sets how dates, times and numbers look; each of these formats can be changed on its own.
+
+## Contents
+
+- [Getting started](EN-Getting-started): signing in, a tour of the interface, your account, language, region and theme.
+- [Pages](EN-Pages): creating, icons and covers, the tree, moving, the trash.
+- [The editor](EN-The-editor): the “/” menu, formatting, links, Markdown shortcuts.
+- [Blocks](EN-Blocks): every kind of block, from lists to synced blocks.
+- Organizing: [folders](EN-Folders), [tags](EN-Tags), [properties](EN-Properties), [collections](EN-Collections) and the [journal](EN-Journal).
+- [Templates](EN-Templates): pages made from a template, variables, inheritance.
+- [Databases](EN-Databases): rows, columns, views (table, list, kanban, gallery, calendar), filters and sorts, row templates.
+- [Search](EN-Search).
+- [Workspaces and sharing](EN-Workspaces-and-sharing): workspaces, members and roles.
+- [Importing notes](EN-Importing-notes) from other applications, and [exporting](EN-Exporting) to Markdown, PDF and CSV.
+- [Offline work and synchronization](EN-Offline-work-and-synchronization).
+- [Administration](EN-Administration): invitations, accounts and backups, for the administrator of the server.
+- [Keyboard shortcuts](EN-Keyboard-shortcuts).
+- [Tutorial](EN-Tutorial): a progressive tour of Trameo, lesson by lesson.
+
+## For whoever runs the server
+
+Installing, updating and backing up a Trameo server are explained apart from this guide: see the [README of the project](https://github.com/amigne/trameo/blob/dev/README.md), [importing on the server side](https://github.com/amigne/trameo/blob/dev/docs/import.md) and [backups](https://github.com/amigne/trameo/blob/dev/docs/sauvegarde.md).
