@@ -15,7 +15,7 @@ Un modèle se modifie comme n'importe quelle page. Un bandeau en haut indique «
 
 - Sur le modèle, cliquez sur **Nouvelle page depuis ce modèle** (dans le bandeau ou dans **Actions sur la page**).
 - Sur une page vide, sous le contenu, **Partir d'un modèle :** propose les premiers modèles ; **Tous les modèles…** les affiche tous.
-- Dans un dossier dont le **Modèle des nouvelles pages** est réglé, chaque nouvelle page part de lui ([Dossiers](FR-Dossiers#modèle-des-nouvelles-pages)).
+- Dans un dossier dont le **Modèle des nouvelles pages** est réglé, chaque nouvelle page part de lui ([Dossiers](FR-Dossiers#modèle-des-nouvelles-pages)). Sur le dossier **Journal**, chaque nouveau jour reçoit ainsi sa mise en page ([Journal](FR-Journal#un-modèle-pour-chaque-jour)).
 
 ## Appliquer un modèle à une page
 

@@ -20,7 +20,7 @@ Le menu **Actions sur le dossier** (« ⋯ » en haut à droite) propose **Nouve
 
 ## Modèle des nouvelles pages
 
-Dans **Actions sur le dossier**, **Modèle des nouvelles pages** choisit un modèle : chaque page créée dans le dossier part alors de lui. Choisissez **Aucun** pour créer de nouveau des pages vides. Voir [Modèles](FR-Modèles).
+Dans **Actions sur le dossier**, **Modèle des nouvelles pages** choisit un modèle : chaque page créée dans le dossier part alors de lui, y compris les pages du journal dans le dossier **Journal** ([Journal](FR-Journal#un-modèle-pour-chaque-jour)). Choisissez **Aucun** pour créer de nouveau des pages vides. Voir [Modèles](FR-Modèles).
 
 ## La liste d'un dossier
 

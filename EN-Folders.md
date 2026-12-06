@@ -20,7 +20,7 @@ The **Folder actions** menu (“⋯” at the top right) offers **New page in th
 
 ## Template of new pages
 
-In **Folder actions**, **Template of new pages** chooses a template: every page created in the folder then starts from it. Choose **None** to create empty pages again. See [Templates](EN-Templates).
+In **Folder actions**, **Template of new pages** chooses a template: every page created in the folder then starts from it, journal pages included in the **Journal** folder ([Journal](EN-Journal#a-template-for-each-day)). Choose **None** to create empty pages again. See [Templates](EN-Templates).
 
 ## The list of a folder
 
