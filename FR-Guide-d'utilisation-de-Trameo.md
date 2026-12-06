@@ -21,10 +21,11 @@ L'interface et ce guide existent en anglais et en français. Pour changer la lan
 - [Bases de données](FR-Bases-de-données) : lignes, colonnes, vues (tableau, liste, kanban, galerie, calendrier), filtres et tris, modèles de lignes.
 - [Recherche](FR-Recherche).
 - [Commentaires](FR-Commentaires) : discussions sur une page ou un passage, mentions et notifications.
+- [Assistant IA](FR-Assistant-IA) : questions à un modèle d'IA sur une page et ses sous-pages, clés d'API.
 - [Espaces et partage](FR-Espaces-et-partage) : espaces, membres et rôles.
 - [Importer des notes](FR-Importer-des-notes) depuis d'autres applications, et [exporter](FR-Exporter) en Markdown, PDF et CSV.
 - [Hors ligne et synchronisation](FR-Hors-ligne-et-synchronisation).
-- [Administration](FR-Administration) : invitations, comptes et sauvegardes, pour l'administrateur du serveur.
+- [Administration](FR-Administration) : invitations, comptes, sauvegardes et IA, pour l'administrateur du serveur.
 - [Raccourcis clavier](FR-Raccourcis-clavier).
 - [Tutoriel](FR-Tutoriel) : un tour progressif de Trameo, leçon par leçon.
 
