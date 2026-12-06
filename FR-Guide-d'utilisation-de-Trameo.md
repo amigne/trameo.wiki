@@ -20,6 +20,7 @@ L'interface et ce guide existent en anglais et en français. Pour changer la lan
 - [Modèles](FR-Modèles) : pages créées depuis un modèle, variables, héritage.
 - [Bases de données](FR-Bases-de-données) : lignes, colonnes, vues (tableau, liste, kanban, galerie, calendrier), filtres et tris, modèles de lignes.
 - [Recherche](FR-Recherche).
+- [Commentaires](FR-Commentaires) : discussions sur une page ou un passage, mentions et notifications.
 - [Espaces et partage](FR-Espaces-et-partage) : espaces, membres et rôles.
 - [Importer des notes](FR-Importer-des-notes) depuis d'autres applications, et [exporter](FR-Exporter) en Markdown, PDF et CSV.
 - [Hors ligne et synchronisation](FR-Hors-ligne-et-synchronisation).

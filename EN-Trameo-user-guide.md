@@ -20,6 +20,7 @@ The interface and this guide exist in English and in French. To change the langu
 - [Templates](EN-Templates): pages made from a template, variables, inheritance.
 - [Databases](EN-Databases): rows, columns, views (table, list, kanban, gallery, calendar), filters and sorts, row templates.
 - [Search](EN-Search).
+- [Comments](EN-Comments): discussions on a page or a passage, mentions and notifications.
 - [Workspaces and sharing](EN-Workspaces-and-sharing): workspaces, members and roles.
 - [Importing notes](EN-Importing-notes) from other applications, and [exporting](EN-Exporting) to Markdown, PDF and CSV.
 - [Offline work and synchronization](EN-Offline-work-and-synchronization).
