@@ -20,7 +20,7 @@ Under the content of a day's page, **Activity of the day** lists the pages you c
 
 - Click a page to open it with your changes of that day highlighted (see [Page history](EN-Page-history)).
 - A page in the trash opens the trash of its workspace.
-- A page deleted for good shows as **No longer available**.
+- The pages you deleted for good from a trash that day make a single line, **Items deleted from the trash**, with their number.
 
 ![The activity of the day under a journal page](https://raw.githubusercontent.com/wiki/amigne/trameo/en/images/journal-activity.png)
 
