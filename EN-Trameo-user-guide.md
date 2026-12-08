@@ -20,6 +20,7 @@ The interface and this guide exist in English and in French. To change the langu
 - [Templates](EN-Templates): pages made from a template, variables, inheritance.
 - [Databases](EN-Databases): rows, columns, views (table, list, kanban, gallery, calendar), filters and sorts, row templates.
 - [Search](EN-Search).
+- [Page history](EN-Page-history): the versions of a page, who changed what, looking at an earlier version and restoring it.
 - [Comments](EN-Comments): discussions on a page or a passage, mentions and notifications.
 - [AI assistant](EN-AI-assistant): questions to an AI model about a page and its subpages, pages written or edited by the assistant, generated images, API keys.
 - [Workspaces and sharing](EN-Workspaces-and-sharing): workspaces, members and roles.
