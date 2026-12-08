@@ -23,7 +23,7 @@ L'interface et ce guide existent en anglais et en français. Pour changer la lan
 - [Commentaires](FR-Commentaires) : discussions sur une page ou un passage, mentions et notifications.
 - [Assistant IA](FR-Assistant-IA) : questions à un modèle d'IA sur une page et ses sous-pages, pages écrites ou modifiées par l'assistant, images générées, clés d'API.
 - [Espaces et partage](FR-Espaces-et-partage) : espaces, membres et rôles.
-- [Importer des notes](FR-Importer-des-notes) depuis d'autres applications, et [exporter](FR-Exporter) en Markdown, PDF et CSV.
+- [Importer des notes](FR-Importer-des-notes) depuis d'autres applications, et [exporter](FR-Exporter) en Markdown, PDF et CSV, ou en archive Trameo pour déplacer un espace vers un autre serveur.
 - [Hors ligne et synchronisation](FR-Hors-ligne-et-synchronisation).
 - [Administration](FR-Administration) : invitations, comptes, sauvegardes et IA, pour l'administrateur du serveur.
 - [Raccourcis clavier](FR-Raccourcis-clavier).

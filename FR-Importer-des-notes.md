@@ -2,7 +2,7 @@ _[English](EN-Importing-notes)_
 
 # Importer des notes
 
-Trameo importe les notes d'Obsidian, de Notion, de Joplin, d'AFFiNE, et de tout dossier de fichiers Markdown.
+Trameo importe les notes d'Obsidian, de Notion, de Joplin, d'AFFiNE, et de tout dossier de fichiers Markdown. Pour reprendre un espace entier d'un autre serveur Trameo, voir [Déplacer un espace vers un autre serveur Trameo](FR-Exporter#déplacer-un-espace-vers-un-autre-serveur-trameo).
 
 ## Lancer un import
 
