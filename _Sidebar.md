@@ -19,6 +19,8 @@
 - [Importing notes](EN-Importing-notes)
 - [Exporting](EN-Exporting)
 - [Offline work and synchronization](EN-Offline-work-and-synchronization)
+- [Desktop application (Windows)](EN-Desktop-application-(Windows))
+- [Android application](EN-Android-application)
 - [Administration](EN-Administration)
 - [Keyboard shortcuts](EN-Keyboard-shortcuts)
 
@@ -54,6 +56,8 @@
 - [Importer des notes](FR-Importer-des-notes)
 - [Exporter](FR-Exporter)
 - [Hors ligne et synchronisation](FR-Hors-ligne-et-synchronisation)
+- [Application de bureau (Windows)](FR-Application-de-bureau-(Windows))
+- [Application Android](FR-Application-Android)
 - [Administration](FR-Administration)
 - [Raccourcis clavier](FR-Raccourcis-clavier)
 

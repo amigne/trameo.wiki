@@ -26,6 +26,8 @@ L'interface et ce guide existent en anglais et en français. Pour changer la lan
 - [Espaces et partage](FR-Espaces-et-partage) : espaces, membres et rôles.
 - [Importer des notes](FR-Importer-des-notes) depuis d'autres applications, et [exporter](FR-Exporter) en Markdown, PDF et CSV, ou en archive Trameo pour déplacer un espace vers un autre serveur.
 - [Hors ligne et synchronisation](FR-Hors-ligne-et-synchronisation).
+- [Application de bureau (Windows)](FR-Application-de-bureau-(Windows)) : installation, connexion à votre serveur, travail hors ligne.
+- [Application Android](FR-Application-Android) : installation, connexion, Trameo sur un écran de téléphone.
 - [Administration](FR-Administration) : invitations, comptes, sauvegardes et IA, pour l'administrateur du serveur.
 - [Raccourcis clavier](FR-Raccourcis-clavier).
 - [Tutoriel](FR-Tutoriel) : un tour progressif de Trameo, leçon par leçon.

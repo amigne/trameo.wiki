@@ -26,6 +26,8 @@ The interface and this guide exist in English and in French. To change the langu
 - [Workspaces and sharing](EN-Workspaces-and-sharing): workspaces, members and roles.
 - [Importing notes](EN-Importing-notes) from other applications, and [exporting](EN-Exporting) to Markdown, PDF and CSV, or as a Trameo archive to move a workspace to another server.
 - [Offline work and synchronization](EN-Offline-work-and-synchronization).
+- [Desktop application (Windows)](EN-Desktop-application-(Windows)): installing, connecting to your server, working offline.
+- [Android application](EN-Android-application): installing, connecting, Trameo on a phone screen.
 - [Administration](EN-Administration): invitations, accounts, backups and AI, for the administrator of the server.
 - [Keyboard shortcuts](EN-Keyboard-shortcuts).
 - [Tutorial](EN-Tutorial): a progressive tour of Trameo, lesson by lesson.
