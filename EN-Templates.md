@@ -48,7 +48,7 @@ On a template, **Inherits from the template** chooses a parent template. The tem
 
 ## Templates of database rows
 
-A database can have its own templates for new rows; see [Databases](EN-Databases#templates-of-rows).
+A database can have its own templates for new rows; see [Databases](EN-Databases#templates-of-rows). One of them can be shown in every row, filled with its values: see [Template content of rows](EN-Databases#template-content-of-rows).
 
 ## Limitations
 

@@ -21,8 +21,11 @@ L'interface et ce guide existent en anglais et en français. Pour changer la lan
 - [Bases de données](FR-Bases-de-données) : lignes, colonnes, vues (tableau, liste, kanban, galerie, calendrier), filtres et tris, modèles de lignes.
 - [Recherche](FR-Recherche).
 - [Historique d'une page](FR-Historique-d'une-page) : les versions d'une page, qui a changé quoi, consulter une version antérieure et la restaurer.
-- [Commentaires](FR-Commentaires) : discussions sur une page ou un passage, mentions et notifications.
+- [Commentaires](FR-Commentaires) : discussions sur une page ou un passage, et mentions.
+- [Notifications](FR-Notifications) : la cloche, le courriel, ce que vous recevez et les heures calmes.
+- [Automatisations](FR-Automatisations) : du travail fait pour vous quand des pages sont créées ou des propriétés changent.
 - [Assistant IA](FR-Assistant-IA) : questions à un modèle d'IA sur une page et ses sous-pages, pages écrites ou modifiées par l'assistant, images générées, clés d'API.
+- [API](FR-API) : des scripts et autres applications qui lisent et écrivent des pages avec un jeton d'API.
 - [Espaces et partage](FR-Espaces-et-partage) : espaces, membres et rôles.
 - [Importer des notes](FR-Importer-des-notes) depuis d'autres applications, et [exporter](FR-Exporter) en Markdown, PDF et CSV, ou en archive Trameo pour déplacer un espace vers un autre serveur.
 - [Hors ligne et synchronisation](FR-Hors-ligne-et-synchronisation).

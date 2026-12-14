@@ -21,8 +21,11 @@ The interface and this guide exist in English and in French. To change the langu
 - [Databases](EN-Databases): rows, columns, views (table, list, kanban, gallery, calendar), filters and sorts, row templates.
 - [Search](EN-Search).
 - [Page history](EN-Page-history): the versions of a page, who changed what, looking at an earlier version and restoring it.
-- [Comments](EN-Comments): discussions on a page or a passage, mentions and notifications.
+- [Comments](EN-Comments): discussions on a page or a passage, and mentions.
+- [Notifications](EN-Notifications): the bell, e-mail, what you receive and quiet hours.
+- [Automations](EN-Automations): work done for you when pages are created or properties change.
 - [AI assistant](EN-AI-assistant): questions to an AI model about a page and its subpages, pages written or edited by the assistant, generated images, API keys.
+- [API](EN-API): scripts and other applications reading and writing pages with an API token.
 - [Workspaces and sharing](EN-Workspaces-and-sharing): workspaces, members and roles.
 - [Importing notes](EN-Importing-notes) from other applications, and [exporting](EN-Exporting) to Markdown, PDF and CSV, or as a Trameo archive to move a workspace to another server.
 - [Offline work and synchronization](EN-Offline-work-and-synchronization).
