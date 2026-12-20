@@ -23,6 +23,8 @@ Dans votre espace personnel, ouvrez le dossier « Voyages ». Pour le faire veni
 
 Les éditeurs créent et modifient les pages ; les lecteurs ne font que les lire. Plusieurs personnes peuvent écrire dans la même page en même temps : les modifications de chacun sont fusionnées.
 
+![Ajouter un membre à l'espace](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/workspace-members.png)
+
 ## Pour aller plus loin
 
 - [Espaces et partage](FR-Espaces-et-partage) : rôles, quitter un espace.

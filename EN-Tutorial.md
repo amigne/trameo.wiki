@@ -13,4 +13,6 @@ This tutorial takes you through Trameo step by step, by preparing a trip to Lisb
 7. [Working together](EN-Lesson-7-–-working-together): a shared workspace and its members.
 8. [In and out](EN-Lesson-8-–-in-and-out): importing, exporting and working offline.
 
+![The trip page at the end of the tutorial](https://raw.githubusercontent.com/wiki/amigne/trameo/en/images/interface.png)
+
 You need an account on a Trameo server ([Getting started](EN-Getting-started)).

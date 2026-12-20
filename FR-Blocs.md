@@ -42,9 +42,13 @@ Un **Encadré** (`/callout`) met une information en valeur dans un cadre coloré
 - un **Titre** ;
 - **Repliable** : le contenu se replie sous le titre, et **Replié à l'ouverture de la page** le garde replié jusqu'à ce qu'on l'ouvre.
 
+![Un encadré, et ses réglages](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/block-callout.png)
+
 ## Blocs repliables
 
 Un **Bloc repliable** (`/toggle`) a un titre toujours visible et un contenu qui se replie. Cliquez sur la flèche pour l'ouvrir ou le fermer. Replier un bloc ne change que ce que vous voyez : les autres le voient toujours comme ils l'ont laissé.
+
+![Un bloc dépliable](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/block-toggle.png)
 
 ## Blocs de code
 
@@ -55,6 +59,8 @@ Un bloc **Code** (`/code`, ou ` ``` ` en début de ligne) affiche du code avec c
 - **Afficher les numéros de ligne** ou **Masquer les numéros de ligne** ;
 - **Copier le code**.
 
+![Un bloc de code et sa barre d'outils](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/block-code.png)
+
 ## Formules
 
 Les formules s'écrivent en LaTeX.
@@ -63,6 +69,8 @@ Les formules s'écrivent en LaTeX.
 - **Formule dans le texte** (`/math-inline`, ou `$x^2$` dans le texte) : une équation au fil d'une phrase.
 
 Cliquez sur une formule pour la modifier. Dans une formule sur sa propre ligne, <kbd>Ctrl</kbd> + <kbd>Entrée</kbd> valide et <kbd>Échap</kbd> annule ; dans une formule dans le texte, <kbd>Entrée</kbd> valide.
+
+![Une formule sur sa propre ligne](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/block-formula.png)
 
 ## Tableaux
 
@@ -76,6 +84,8 @@ Un **Tableau** (`/table`) contient des lignes et des colonnes ; chaque cellule p
 
 Faites glisser le bord d'une colonne pour changer sa largeur. Faites glisser la poignée d'une ligne ou d'une colonne pour la déplacer, ou cliquez dessus pour la sélectionner.
 
+![Un tableau et sa barre d'outils](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/block-table.png)
+
 ## Colonnes
 
 **2 colonnes**, **3 colonnes** ou **4 colonnes** (`/columns2`, `/columns3`, `/columns4`) placent des blocs côte à côte. Tant que le curseur est dans une colonne, sa barre d'outils propose :
@@ -86,6 +96,8 @@ Faites glisser le bord d'une colonne pour changer sa largeur. Faites glisser la 
 - **Retirer les colonnes (garder le contenu)** : les blocs sont remis l'un sous l'autre.
 
 Faites glisser l'espace entre deux colonnes pour changer leurs largeurs. Sur un écran étroit, les colonnes s'affichent l'une sous l'autre.
+
+![Deux colonnes et leur barre d'outils](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/block-columns.png)
 
 ## Onglets
 
@@ -98,13 +110,19 @@ Des **Onglets** (`/tabs`) contiennent plusieurs volets, dont un seul est visible
 
 L'onglet que vous ouvrez ne change que ce que vous voyez : chaque lecteur commence sur le premier onglet. À l'impression, tous les volets s'affichent avec leur titre.
 
+![Des onglets et leur barre d'outils](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/block-tabs.png)
+
 ## Sommaire
 
 Un **Sommaire** (`/toc`) liste les titres de la page, et reste à jour pendant que vous écrivez. Cliquez sur une entrée pour faire défiler jusqu'à son titre, dans la même page.
 
+![Une table des matières](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/block-toc.png)
+
 ## Boutons
 
 Un **Bouton** (`/button`) exécute une automatisation au clic. Voir [Boutons](FR-Automatisations#boutons).
+
+![Un bouton](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/automation-button.png)
 
 ## Notes de bas de page
 
@@ -116,9 +134,13 @@ Une **Date** (`/date`) s'affiche dans le format de date propre à chaque lecteur
 
 Cliquez sur une date pour la changer, ajouter une **Heure**, ou une **Date de fin** pour en faire une période. **Supprimer** l'enlève. Choisissez la date dans le calendrier, ou tapez-la : une date tapée est gardée quand vous appuyez sur Entrée ou quittez le champ.
 
+![Modifier une date](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/block-date.png)
+
 ## Mentions de personnes
 
 **Mentionner une personne** (`/mention`), ou tapez `@` dans le texte, puis choisissez un membre de l'espace. La mention affiche son nom actuel.
+
+![Mentionner un membre](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/block-mention.png)
 
 ## Liens vers des pages
 
@@ -167,6 +189,8 @@ Pour transformer des blocs existants en bloc synchronisé, sélectionnez-les (du
 ## Vues d'une base de données
 
 **Base de données** (`/database`) crée une nouvelle base dans la page ; **Vue d'une base de données** (`/linked-database`) affiche une base existante de l'espace. Les deux sont décrites dans [Bases de données](FR-Bases-de-données#une-base-dans-une-page).
+
+![Une vue d'une base dans une page](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/linked-database.png)
 
 ## Contenu du modèle
 

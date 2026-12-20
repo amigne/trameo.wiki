@@ -27,7 +27,11 @@ In this lesson, you create the page of the trip and write in it.
 2. Add “Book the flights” and “Find a hotel”. Check the first one when it is done.
 3. Type `/callout` to add a callout, and write a reminder in it: “Passports valid until at least June”.
 
+![The “/” menu](https://raw.githubusercontent.com/wiki/amigne/trameo/en/images/slash-menu.png)
+
 There is no button to save: everything is saved as you type.
+
+![The trip page, with its icon, a list, tasks and a callout](https://raw.githubusercontent.com/wiki/amigne/trameo/en/images/interface.png)
 
 ## Going further
 

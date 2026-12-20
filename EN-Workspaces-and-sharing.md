@@ -8,9 +8,13 @@ A workspace has its own pages, tags, properties, templates and members. Every ac
 
 Click the name of the workspace at the top of the sidebar: the list shows every workspace you belong to, with your role in each (**Personal** for your own). Click one to open it.
 
+![The menu of the workspace](https://raw.githubusercontent.com/wiki/amigne/trameo/en/images/workspace-menu.png)
+
 ## Creating a shared workspace
 
 In the same menu, choose **New shared workspace**, type the **Workspace name**, then click **Create the workspace**. You are its owner.
+
+![Creating a shared workspace](https://raw.githubusercontent.com/wiki/amigne/trameo/en/images/new-workspace.png)
 
 ## Members and roles
 
@@ -35,6 +39,8 @@ An owner can:
 Any member can **Leave the workspace**.
 
 To invite someone who has no account yet, ask the administrator of the server for an invitation link to this workspace ([Administration](EN-Administration#inviting-someone)).
+
+![Adding a member](https://raw.githubusercontent.com/wiki/amigne/trameo/en/images/workspace-members.png)
 
 ## Working together on a page
 

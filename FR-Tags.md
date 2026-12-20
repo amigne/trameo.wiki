@@ -16,6 +16,8 @@ Pour retirer un tag d'une page, cliquez sur sa croix (**Retirer le tag**).
 
 Cliquez sur un tag, sur une page ou dans la section **Tags** de la barre latérale, pour voir toutes les pages qui le portent, avec l'endroit où se trouve chacune. La barre latérale indique combien de pages portent chaque tag.
 
+![Les pages d'un tag, et sa couleur](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/tag-pages.png)
+
 ## Gérer un tag
 
 Sur la page d'un tag :

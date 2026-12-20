@@ -25,6 +25,8 @@ Hover a block: two buttons appear on its left.
 
 Each item of a list has its own handle, so items can be reordered.
 
+![The buttons on the left of a block](https://raw.githubusercontent.com/wiki/amigne/trameo/en/images/block-handle.png)
+
 ## Formatting text
 
 Select text: the formatting bar appears.
@@ -59,6 +61,8 @@ On a Mac, use <kbd>⌘</kbd> instead of <kbd>Ctrl</kbd>.
 - A right click on a link shows its address, with **Edit the link** and **Remove the link**.
 
 To link to another page of the workspace, type `[[`: see [Blocks](EN-Blocks#links-to-pages).
+
+![The menu of a link](https://raw.githubusercontent.com/wiki/amigne/trameo/en/images/link-menu.png)
 
 ## Markdown shortcuts
 

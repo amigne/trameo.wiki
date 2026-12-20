@@ -14,6 +14,8 @@ The pages arrive in a new folder of the workspace, named after the source and th
 
 At the end, a report gives the number of pages, folders, databases, attached files and tags created, and lists the warnings (a link whose page was not in the archive, a file too large…). **Open the folder** opens the imported pages; **Import something else** starts another import.
 
+![The window to import notes](https://raw.githubusercontent.com/wiki/amigne/trameo/en/images/import-notes.png)
+
 ## Obsidian
 
 Compress the folder of the vault into a `.zip` (right-click on the folder, “Compress”), then import it.
@@ -28,6 +30,10 @@ Two methods:
 
 - **Notion connection** (recommended): in Notion's developer portal, create a connection with the “API token” method, give it access to the pages to import, and copy its token into Trameo. The window shows each step. Colors, columns, synced blocks, databases with their columns and values, and attached files come across. The token is only used for this import: you can delete the connection in Notion afterwards.
 - **Export archive**: in Notion, Settings › Workspace › “Export all workspace content”, format “Markdown & CSV”, then import the `.zip` as it is.
+
+With the Notion connection, a relation between two imported databases stays a relation, and a two-way relation also gets its [reverse relation column](EN-Databases#reverse-relation-columns) in the other database. A rollup becomes a [rollup column](EN-Databases#rollup-columns) when Trameo offers its function.
+
+![The steps of the Notion connection](https://raw.githubusercontent.com/wiki/amigne/trameo/en/images/import-notion.png)
 
 ## Joplin
 
@@ -48,10 +54,11 @@ Import a `.zip` of `.md` files from any other tool. Folders become folders, link
 - Importing needs the role of owner or editor in the workspace.
 - The size of an archive is limited by your server; the window shows the limit.
 - You can run at most two imports at a time.
-- The files of an import count in your storage quota, when your server sets one.
+- The files of an import count in your storage quota, when your server sets one. Once it is used up, the remaining files are left out, and the import report lists them.
 - A note larger than 20 MB is skipped, and listed in the report.
 - Content Trameo cannot show yet is kept as an imported block, which can be copied, turned into a code block or deleted.
 - Images hosted elsewhere than in the export are not downloaded.
 - Comments, and the formulas of Notion databases, are not imported (formulas keep their result).
 - Mentions of people from Notion keep their name but are linked to no Trameo account.
+- A Notion relation to a database that is not imported keeps the titles of its pages, as text; a Notion rollup that Trameo cannot compute (an unsupported function, or one that reads the title, a formula or another rollup) keeps its result. With an export archive, relations and rollups keep their text.
 - Confluence cannot be imported yet.

@@ -16,11 +16,13 @@ Donnez au dossier un titre, et une icône si vous le souhaitez, comme pour une p
 
 Dans un dossier, **Nouvelle page** et **Nouveau dossier** créent un élément à l'intérieur. Vous pouvez aussi faire glisser des éléments dans le dossier depuis l'arbre, ou utiliser **Déplacer vers…** ([Pages](FR-Pages#déplacer-des-pages)).
 
-Le menu **Actions sur le dossier** (« ⋯ » en haut à droite) propose **Nouvelle page dans ce dossier**, **Nouveau sous-dossier** et **Mettre à la corbeille**.
+Le menu **Actions sur le dossier** (« ⋯ » en haut à droite) propose **Nouvelle page dans ce dossier**, **Nouveau sous-dossier** et **Mettre à la corbeille**. Un dossier qui ne contient rien est supprimé définitivement, avec **Annuler** pendant quelques secondes ([Éléments vides](FR-Pages#éléments-vides)).
 
 ## Modèle des nouvelles pages
 
 Dans **Actions sur le dossier**, **Modèle des nouvelles pages** choisit un modèle : chaque page créée dans le dossier part alors de lui, y compris les pages du journal dans le dossier **Journal** ([Journal](FR-Journal#un-modèle-pour-chaque-jour)). Choisissez **Aucun** pour créer de nouveau des pages vides. Voir [Modèles](FR-Modèles).
+
+![Le modèle des nouvelles pages, dans les actions du dossier](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/folder-template.png)
 
 ## La liste d'un dossier
 
@@ -30,6 +32,8 @@ La liste montre chaque élément avec son icône et son titre. Au-dessus :
 - **Filtrer** ne garde que les éléments qui remplissent toutes les conditions ajoutées avec **Ajouter un filtre** ([Propriétés](FR-Propriétés#filtres)).
 
 Cliquez sur l'en-tête d'une colonne pour trier la liste selon elle : croissant, puis décroissant, puis retour à l'ordre de l'arbre.
+
+![La liste d'un dossier](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/folder-list.png)
 
 ## Limitations
 

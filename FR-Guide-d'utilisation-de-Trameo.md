@@ -16,7 +16,7 @@ L'interface et ce guide existent en anglais et en français. Pour changer la lan
 - [Pages](FR-Pages) : création, icônes et couvertures, l'arbre, les déplacements, la corbeille.
 - [L'éditeur](FR-L'éditeur) : le menu « / », la mise en forme, les liens, les raccourcis Markdown.
 - [Blocs](FR-Blocs) : chaque type de bloc, des listes aux blocs synchronisés.
-- Organiser : [dossiers](FR-Dossiers), [tags](FR-Tags), [propriétés](FR-Propriétés), [collections](FR-Collections) et [journal](FR-Journal).
+- Organiser : [dossiers](FR-Dossiers), [tags](FR-Tags), [propriétés](FR-Propriétés), [collections](FR-Collections), [journal](FR-Journal) et [scratchpad](FR-Scratchpad).
 - [Modèles](FR-Modèles) : pages créées depuis un modèle, variables, héritage.
 - [Bases de données](FR-Bases-de-données) : lignes, colonnes, vues (tableau, liste, kanban, galerie, calendrier), filtres et tris, modèles de lignes.
 - [Recherche](FR-Recherche).

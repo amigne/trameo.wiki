@@ -16,7 +16,7 @@ The interface and this guide exist in English and in French. To change the langu
 - [Pages](EN-Pages): creating, icons and covers, the tree, moving, the trash.
 - [The editor](EN-The-editor): the “/” menu, formatting, links, Markdown shortcuts.
 - [Blocks](EN-Blocks): every kind of block, from lists to synced blocks.
-- Organizing: [folders](EN-Folders), [tags](EN-Tags), [properties](EN-Properties), [collections](EN-Collections) and the [journal](EN-Journal).
+- Organizing: [folders](EN-Folders), [tags](EN-Tags), [properties](EN-Properties), [collections](EN-Collections), the [journal](EN-Journal) and the [scratchpad](EN-Scratchpad).
 - [Templates](EN-Templates): pages made from a template, variables, inheritance.
 - [Databases](EN-Databases): rows, columns, views (table, list, kanban, gallery, calendar), filters and sorts, row templates.
 - [Search](EN-Search).

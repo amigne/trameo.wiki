@@ -25,6 +25,8 @@ Survolez un bloc : deux boutons apparaissent à sa gauche.
 
 Chaque élément d'une liste a sa propre poignée : les éléments peuvent donc être réordonnés.
 
+![Les boutons à gauche d'un bloc](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/block-handle.png)
+
 ## Mettre en forme le texte
 
 Sélectionnez du texte : la barre de mise en forme apparaît.
@@ -59,6 +61,8 @@ Sur Mac, utilisez <kbd>⌘</kbd> au lieu de <kbd>Ctrl</kbd>.
 - Un clic droit sur un lien affiche son adresse, avec **Modifier le lien** et **Retirer le lien**.
 
 Pour lier une autre page de l'espace, tapez `[[` : voir [Blocs](FR-Blocs#liens-vers-des-pages).
+
+![Le menu d'un lien](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/link-menu.png)
 
 ## Raccourcis Markdown
 

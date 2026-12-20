@@ -13,4 +13,6 @@ Ce tutoriel vous fait parcourir Trameo pas à pas, en préparant un voyage à Li
 7. [Travailler à plusieurs](FR-Leçon-7-–-travailler-à-plusieurs) : un espace partagé et ses membres.
 8. [Entrer et sortir](FR-Leçon-8-–-entrer-et-sortir) : importer, exporter et travailler hors ligne.
 
+![La page du voyage à la fin du tutoriel](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/interface.png)
+
 Il vous faut un compte sur un serveur Trameo ([Prise en main](FR-Prise-en-main)).

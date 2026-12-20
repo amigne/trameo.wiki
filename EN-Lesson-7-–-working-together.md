@@ -23,6 +23,8 @@ In your personal workspace, open the folder “Travel”. To bring it into the s
 
 Editors create and change pages; readers only read them. Several people can write in the same page at the same time: everyone's changes are merged.
 
+![Adding a member to the workspace](https://raw.githubusercontent.com/wiki/amigne/trameo/en/images/workspace-members.png)
+
 ## Going further
 
 - [Workspaces and sharing](EN-Workspaces-and-sharing): roles, leaving a workspace.

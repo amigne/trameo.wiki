@@ -13,6 +13,8 @@ Le jeton agit avec vos droits, dans les espaces qu'il atteint. Ses modifications
 
 La référence de l'API, un document OpenAPI, est publiée avec chaque version de Trameo (`trameo-openapi.json`). Elle s'ouvre dans n'importe quel visualiseur OpenAPI.
 
+![Les jetons d'API d'un compte](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/account-tokens.png)
+
 ## Exemples
 
 Avec `TRAMEO` l'adresse du serveur et `TOKEN` le jeton :
