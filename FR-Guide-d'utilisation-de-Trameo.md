@@ -13,7 +13,7 @@ L'interface et ce guide existent en anglais et en français. Pour changer la lan
 ## Sommaire
 
 - [Prise en main](FR-Prise-en-main) : connexion, tour de l'interface, votre compte, langue, région et thème.
-- [Pages](FR-Pages) : création, icônes et couvertures, l'arbre, les déplacements, la corbeille.
+- [Pages](FR-Pages) : création, icônes et couvertures, l'arbre, les déplacements, le ménage, la corbeille.
 - [L'éditeur](FR-L'éditeur) : le menu « / », la mise en forme, les liens, les raccourcis Markdown.
 - [Blocs](FR-Blocs) : chaque type de bloc, des listes aux blocs synchronisés.
 - Organiser : [dossiers](FR-Dossiers), [tags](FR-Tags), [propriétés](FR-Propriétés), [collections](FR-Collections), [journal](FR-Journal) et [scratchpad](FR-Scratchpad).

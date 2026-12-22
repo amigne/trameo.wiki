@@ -13,7 +13,7 @@ The interface and this guide exist in English and in French. To change the langu
 ## Contents
 
 - [Getting started](EN-Getting-started): signing in, a tour of the interface, your account, language, region and theme.
-- [Pages](EN-Pages): creating, icons and covers, the tree, moving, the trash.
+- [Pages](EN-Pages): creating, icons and covers, the tree, moving, cleaning up, the trash.
 - [The editor](EN-The-editor): the “/” menu, formatting, links, Markdown shortcuts.
 - [Blocks](EN-Blocks): every kind of block, from lists to synced blocks.
 - Organizing: [folders](EN-Folders), [tags](EN-Tags), [properties](EN-Properties), [collections](EN-Collections), the [journal](EN-Journal) and the [scratchpad](EN-Scratchpad).
