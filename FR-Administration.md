@@ -2,7 +2,7 @@ _[English](EN-Administration)_
 
 # Administration
 
-Cette section s'adresse à l'administrateur du serveur Trameo. Cliquez sur votre nom en bas de la barre latérale, puis sur **Administration**.
+Cette section s'adresse à l'administrateur du serveur Trameo. Pour installer ou mettre à jour le serveur lui-même, voir [Installer et mettre à jour un serveur](FR-Installer-et-mettre-à-jour-un-serveur). Cliquez sur votre nom en bas de la barre latérale, puis sur **Administration**.
 
 Les onglets de gauche sont regroupés en rubriques :
 
@@ -56,6 +56,8 @@ Les assistants d'IA qui ajoutent Trameo comme connecteur (Claude, ChatGPT…) se
 - **Les applications qui redirigent vers les hôtes ci-dessous** : listez-les, un par ligne, par exemple `claude.ai`, `chatgpt.com`, ou `localhost` pour les applications installées sur l'ordinateur de la personne ; une application qui ouvre son propre schéma d'adresse (`com.example.app:/…`) se liste par ce schéma suivi de deux-points (`com.example.app:`) ; `*.example.org` autorise ses sous-domaines ;
 - **Chaque application, une fois approuvée par un administrateur** : une nouvelle application affiche **En attente d'approbation** jusqu'à ce que vous cliquiez sur **Approuver**.
 
+Le serveur doit pour cela connaître son adresse publique. Dans son fichier `.env`, donnez à `TRAMEO_PUBLIC_URL` l'adresse à laquelle on ouvre Trameo, par exemple `https://notes.example.org`, puis lancez `docker compose up -d`. D'ici là, aucune application ne peut se connecter, et un avertissement le signale dans cet onglet.
+
 La liste des **Applications inscrites** montre chacune avec les adresses vers lesquelles elle redirige et son nombre de connexions. Supprimer une application la déconnecte de tous les comptes. Revenir à **Désactivé : aucune application ne peut se connecter** arrête aussitôt les nouvelles connexions, et les applications connectées dans l'heure.
 
 ## Espaces supprimés
@@ -74,7 +76,7 @@ L'onglet **Sauvegardes** montre l'état des sauvegardes du serveur :
 - les alertes prévues si une sauvegarde échoue ou est trop ancienne ;
 - chaque sauvegarde avec sa date, sa taille et son état : **Prouvée** (restaurée avec succès lors d'un essai), **Échec**, **En cours** ou **Non prouvée**.
 
-**Sauvegarder maintenant** lance une sauvegarde aussitôt.
+**Sauvegarder maintenant** lance une sauvegarde aussitôt. Les réglages, les copies sur une autre machine, le chiffrement et la restauration sont expliqués dans [Sauvegarder et restaurer](FR-Sauvegarder-et-restaurer-une-instance-Trameo).
 
 Quand la dernière sauvegarde a échoué ou est en retard, un avertissement (**Sauvegarde en échec** ou **Sauvegarde en retard**) apparaît au-dessus de votre nom dans la barre latérale ; cliquez dessus pour ouvrir **Administration**.
 
@@ -140,7 +142,7 @@ L'onglet **Export PDF** choisit ce que fait **Exporter en PDF**, dans le menu d'
 
 ![L'onglet Export PDF, dans l'administration](https://raw.githubusercontent.com/wiki/amigne/trameo/fr/images/admin-pdf.png)
 
-**Produit par le serveur** ne peut être choisi que tant que le service de rendu du serveur tourne ; il se démarre sur le serveur. S'il ne répond plus, les pages s'impriment par le navigateur jusqu'à son retour.
+**Produit par le serveur** ne peut être choisi que tant que le service de rendu du serveur tourne ; il se [démarre sur le serveur](FR-Installer-et-mettre-à-jour-un-serveur#services-facultatifs). S'il ne répond plus, les pages s'impriment par le navigateur jusqu'à son retour.
 
 ## Limitations
 

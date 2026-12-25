@@ -26,6 +26,8 @@
 - [Desktop application (Windows)](EN-Desktop-application-(Windows))
 - [Android application](EN-Android-application)
 - [Administration](EN-Administration)
+- [Installing and updating a server](EN-Installing-and-updating-a-server)
+- [Backing up and restoring a Trameo instance](EN-Backing-up-and-restoring-a-Trameo-instance)
 - [Keyboard shortcuts](EN-Keyboard-shortcuts)
 
 **[Tutorial](EN-Tutorial)**
@@ -67,6 +69,8 @@
 - [Application de bureau (Windows)](FR-Application-de-bureau-(Windows))
 - [Application Android](FR-Application-Android)
 - [Administration](FR-Administration)
+- [Installer et mettre à jour un serveur](FR-Installer-et-mettre-à-jour-un-serveur)
+- [Sauvegarder et restaurer une instance Trameo](FR-Sauvegarder-et-restaurer-une-instance-Trameo)
 - [Raccourcis clavier](FR-Raccourcis-clavier)
 
 **[Tutoriel](FR-Tutoriel)**

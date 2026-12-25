@@ -32,9 +32,11 @@ L'interface et ce guide existent en anglais et en français. Pour changer la lan
 - [Application de bureau (Windows)](FR-Application-de-bureau-(Windows)) : installation, connexion à votre serveur, travail hors ligne.
 - [Application Android](FR-Application-Android) : installation, connexion, Trameo sur un écran de téléphone.
 - [Administration](FR-Administration) : invitations, comptes, sauvegardes et IA, pour l'administrateur du serveur.
+- [Installer et mettre à jour un serveur](FR-Installer-et-mettre-à-jour-un-serveur) : Docker, le premier compte, HTTPS, les mises à jour, un mot de passe oublié.
+- [Sauvegarder et restaurer](FR-Sauvegarder-et-restaurer-une-instance-Trameo) : réglages et alertes, copies, chiffrement, restauration.
 - [Raccourcis clavier](FR-Raccourcis-clavier).
 - [Tutoriel](FR-Tutoriel) : un tour progressif de Trameo, leçon par leçon.
 
 ## Pour qui gère le serveur
 
-L'installation, la mise à jour et la sauvegarde d'un serveur Trameo sont expliquées à part : voir le [README du projet](https://github.com/amigne/trameo/blob/dev/README.md), [l'import côté serveur](https://github.com/amigne/trameo/blob/dev/docs/import.md) et [la sauvegarde](https://github.com/amigne/trameo/blob/dev/docs/sauvegarde.md).
+Commencez par [Installer et mettre à jour un serveur](FR-Installer-et-mettre-à-jour-un-serveur), puis configurez les [sauvegardes](FR-Sauvegarder-et-restaurer-une-instance-Trameo). [Administration](FR-Administration) explique les réglages qui se trouvent dans Trameo même, et [l'import côté serveur](https://github.com/amigne/trameo/blob/v0.4.2/docs/import.md) les imports faits par des scripts.

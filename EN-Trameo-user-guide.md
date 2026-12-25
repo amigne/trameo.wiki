@@ -32,9 +32,11 @@ The interface and this guide exist in English and in French. To change the langu
 - [Desktop application (Windows)](EN-Desktop-application-(Windows)): installing, connecting to your server, working offline.
 - [Android application](EN-Android-application): installing, connecting, Trameo on a phone screen.
 - [Administration](EN-Administration): invitations, accounts, backups and AI, for the administrator of the server.
+- [Installing and updating a server](EN-Installing-and-updating-a-server): Docker, the first account, HTTPS, updates, a forgotten password.
+- [Backing up and restoring](EN-Backing-up-and-restoring-a-Trameo-instance): settings and alerts, copies, encryption, restoring.
 - [Keyboard shortcuts](EN-Keyboard-shortcuts).
 - [Tutorial](EN-Tutorial): a progressive tour of Trameo, lesson by lesson.
 
 ## For whoever runs the server
 
-Installing, updating and backing up a Trameo server are explained apart from this guide: see the [README of the project](https://github.com/amigne/trameo/blob/dev/README.md), [importing on the server side](https://github.com/amigne/trameo/blob/dev/docs/import.md) and [backups](https://github.com/amigne/trameo/blob/dev/docs/sauvegarde.md).
+Start with [Installing and updating a server](EN-Installing-and-updating-a-server), then set up [backups](EN-Backing-up-and-restoring-a-Trameo-instance). [Administration](EN-Administration) explains the settings found in Trameo itself, and [importing on the server side](https://github.com/amigne/trameo/blob/v0.4.2/docs/import.md) the imports made by scripts.
