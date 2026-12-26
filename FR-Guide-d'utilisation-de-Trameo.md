@@ -39,4 +39,4 @@ L'interface et ce guide existent en anglais et en français. Pour changer la lan
 
 ## Pour qui gère le serveur
 
-Commencez par [Installer et mettre à jour un serveur](FR-Installer-et-mettre-à-jour-un-serveur), puis configurez les [sauvegardes](FR-Sauvegarder-et-restaurer-une-instance-Trameo). [Administration](FR-Administration) explique les réglages qui se trouvent dans Trameo même, et [l'import côté serveur](https://github.com/amigne/trameo/blob/v0.4.2/docs/import.md) les imports faits par des scripts.
+Commencez par [Installer et mettre à jour un serveur](FR-Installer-et-mettre-à-jour-un-serveur), puis configurez les [sauvegardes](FR-Sauvegarder-et-restaurer-une-instance-Trameo). [Administration](FR-Administration) explique les réglages qui se trouvent dans Trameo même, et [l'import côté serveur](https://github.com/amigne/trameo/blob/v0.4.3/docs/import.md) les imports faits par des scripts.

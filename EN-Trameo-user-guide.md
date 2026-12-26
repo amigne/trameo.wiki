@@ -39,4 +39,4 @@ The interface and this guide exist in English and in French. To change the langu
 
 ## For whoever runs the server
 
-Start with [Installing and updating a server](EN-Installing-and-updating-a-server), then set up [backups](EN-Backing-up-and-restoring-a-Trameo-instance). [Administration](EN-Administration) explains the settings found in Trameo itself, and [importing on the server side](https://github.com/amigne/trameo/blob/v0.4.2/docs/import.md) the imports made by scripts.
+Start with [Installing and updating a server](EN-Installing-and-updating-a-server), then set up [backups](EN-Backing-up-and-restoring-a-Trameo-instance). [Administration](EN-Administration) explains the settings found in Trameo itself, and [importing on the server side](https://github.com/amigne/trameo/blob/v0.4.3/docs/import.md) the imports made by scripts.
